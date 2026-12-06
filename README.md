@@ -4,34 +4,38 @@
 
 [English](README.md) · [فارسی](README.fa.md)
 
-DROMIQ is a logistics operations platform concept connecting shipment visibility, fleet coordination, route operations and operational intelligence in one workspace.
+DROMIQ is a logistics operations platform demo that brings shipment visibility, fleet coordination, route operations, and operational insights into one workspace.
 
-## Product areas
+## Live demo
 
-- Shipment creation, editing, search, filtering and tracking history
-- Customer, driver and vehicle records
-- Route operations and shipment associations
-- Operational analytics and shipment status summaries
-- Notification center
-- Public shipment tracking and business inquiry intake
-- Authenticated operations workspace
+**Frontend:** https://dromiq.pages.dev/
+
+> This is a portfolio demo of the main platform. Some backend features may be limited while the hosted API is being stabilized. Do not enter real customer or shipment data.
+
+## Product features
+
+- Shipment creation, search, filtering, and tracking history
+- Public shipment tracking experience
+- Customer, driver, and vehicle management
+- Route planning and shipment associations
+- Operational analytics and status summaries
+- Notifications and business inquiry intake
+- Authenticated operations workspace with role-aware access
 
 ## Technology
 
-**Frontend:** React, TypeScript, Vite, React Router, Leaflet, Recharts and Framer Motion.
-
-**Backend:** Python, Django, Django REST Framework and Simple JWT.
-
-**Data:** PostgreSQL (Neon-compatible) or SQLite for local development.
+- **Frontend:** React, TypeScript, Vite, React Router, Leaflet, Recharts, Framer Motion
+- **Backend:** Python, Django, Django REST Framework, Simple JWT
+- **Database:** PostgreSQL or SQLite for local development
 
 ## Repository structure
 
 - frontend/ — React application
-- backend/ — Django API and domain applications
-- docs/ — product specification, project guide, API schema and deployment checklist
-- .github/workflows/ — automated frontend and backend checks
+- backend/ — Django REST API and domain applications
+- docs/ — product documentation, API schema, and deployment notes
+- .github/workflows/ — automated backend and frontend checks
 
-## Local development
+## Run locally
 
 ### Backend
 
@@ -53,20 +57,25 @@ copy .env.example .env
 npm run dev
 ```
 
-The frontend development server runs on port 5173. Django defaults to port 8000.
+The frontend development server runs on port 5173; Django runs on port 8000 by default.
 
-## API
+## API documentation
 
-- Health: /api/health/
-- OpenAPI documentation: /api/docs/
+When the backend is running:
 
-## Deployment
+- Health check: /api/health/
+- OpenAPI schema: /api/schema/
+- API documentation: /api/docs/
 
-See docs/DEPLOYMENT_CHECKLIST.md for GitHub repository setup, backend hosting, Neon PostgreSQL and Cloudflare Pages configuration.
+## Security notes
+
+- Never commit .env files, production credentials, API keys, or database URLs.
+- Use a unique production DJANGO_SECRET_KEY supplied through the hosting provider's secret environment variables.
+- The included demo dataset uses fictional records only.
 
 ## Project status
 
-DROMIQ is an active portfolio project. The interface and API are under development; production deployment and live third-party infrastructure are not yet configured.
+DROMIQ is an evolving portfolio project. The public demo showcases the product interface and selected workflows; backend hosting and integrations may change during development.
 
 ---
 
