@@ -1,6 +1,6 @@
 
 /* DROMIQ / precision movement identity */
-:root{--ink:#0b1115;--panel:#111b20;--panel-2:#18252b;--line:rgba(222,235,230,.13);--muted:#9aa8a9;--lime:#c8f36a;--orange:#ff795f;--mono:'DM Mono',monospace;--display:'Space Grotesk',sans-serif}
+:root{--ink:#0b1115;--panel:#111b20;--panel-2:#18252b;--line:rgba(222,235,230,.13);--muted:#9aa8a9;--lime:#c8f36a;--orange:#c8f36a;--mono:'DM Mono',monospace;--display:'Space Grotesk',sans-serif}
 html{scroll-behavior:smooth;background:#0b1115}
 body{background:#0b1115;color:#f5f7f4}
 .site-shell{background:#0b1115;color:#f5f7f4}
@@ -44,8 +44,8 @@ body{background:#0b1115;color:#f5f7f4}
 .map-legend{color:#c2ceca}
 .parcel-map-pin{border-color:#c8f36a;background:#c8f36a30;box-shadow:0 0 0 5px #c8f36a1c,0 0 22px #c8f36a99}
 .parcel-map-pin i{background:#c8f36a}
-.parcel-map-pin.orange{border-color:#ff795f;background:#ff795f30;box-shadow:0 0 0 5px #ff795f1c,0 0 22px #ff795f88}
-.parcel-map-pin.orange i{background:#ff795f}
+.parcel-map-pin.orange{border-color:#c8f36a;background:#c8f36a30;box-shadow:0 0 0 5px #c8f36a1c,0 0 22px #c8f36a88}
+.parcel-map-pin.orange i{background:#c8f36a}
 .ticker{background:#111b20;border-color:var(--line)}
 .ticker-label,.ticker-track{color:#b9c5c0}.ticker-track b,.ticker-status{color:#c8f36a}
 .performance-section,.shipment-section,.manifesto-section,.capability-section,.faq-section{background:#0b1115}
@@ -60,7 +60,7 @@ body{background:#0b1115;color:#f5f7f4}
 .shipment-icon{background:#263b3b;color:#c8f36a}
 .progress-track span{background:#c8f36a}
 .status-out_for_delivery{color:#c8f36a;border-color:#647a42}.status-out_for_delivery i{background:#c8f36a}
-.status-in_transit{color:#ff9a83;border-color:#805347}.status-in_transit i{background:#ff795f}
+.status-in_transit{color:#c8f36a;border-color:#805347}.status-in_transit i{background:#c8f36a}
 .services-strip{background:#0e171b}
 .services-intro p,.services-strip article p,.manifesto-copy p,.expanded-heading>p,.faq-section>div:first-child p{color:#aab7b2}
 .services-strip article h3{color:#f5f7f4}
