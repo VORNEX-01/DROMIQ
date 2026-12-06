@@ -470,7 +470,7 @@ function App() {
 
 
 
-    <main className="site-shell">
+    <main className="site-shell">\n\n      <div className="demo-announcement" role="note"><span className="demo-announcement-dot" /> DEMO VERSION <i /> This is a demo of the main DROMIQ platform.</div>
 
 
 
