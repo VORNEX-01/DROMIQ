@@ -1,0 +1,96 @@
+
+/* DROMIQ / precision movement identity */
+:root{--ink:#0b1115;--panel:#111b20;--panel-2:#18252b;--line:rgba(222,235,230,.13);--muted:#9aa8a9;--lime:#c8f36a;--orange:#ff795f;--mono:'DM Mono',monospace;--display:'Space Grotesk',sans-serif}
+html{scroll-behavior:smooth;background:#0b1115}
+body{background:#0b1115;color:#f5f7f4}
+.site-shell{background:#0b1115;color:#f5f7f4}
+.topbar{height:76px;background:rgba(8,14,18,.96);border-bottom:1px solid rgba(200,243,106,.18);backdrop-filter:blur(16px)}
+.brand{font-size:20px;letter-spacing:.16em;color:#f7f8f4}
+.brand-mark{height:26px;width:27px;gap:3px}
+.brand-mark span{background:#c8f36a}
+.brand-period{color:#c8f36a}
+.nav-links a,.login-link{color:#aab5b4}
+.nav-links a:hover,.nav-links .nav-active,.login-link:hover{color:#c8f36a}
+.nav-cta,.tracking-input-wrap button{background:#c8f36a;color:#0b1115;font-weight:700}
+.nav-cta:hover,.tracking-input-wrap button:hover{background:#dcff8a}
+.hero{min-height:760px;grid-template-columns:minmax(430px,.88fr) minmax(0,1.12fr);background:#0b1115;color:#f7f8f4;border-bottom:1px solid rgba(200,243,106,.2)}
+.hero-copy{padding:clamp(58px,7vw,100px) clamp(36px,6vw,92px) 42px;min-height:760px;background:radial-gradient(ellipse at 12% 18%,rgba(200,243,106,.08),transparent 42%),#0b1115;color:#f7f8f4}
+.eyebrow{color:#c8d1cc;font-size:10px;letter-spacing:.16em}
+.eyebrow-line{background:#c8f36a;width:34px}
+.eyebrow-index{color:#718083}
+.hero h1{color:#f7f8f4!important;font-size:clamp(56px,6.2vw,92px);line-height:.93;letter-spacing:-.075em;margin:52px 0 26px;max-width:620px;text-wrap:balance}
+.hero h1 span{color:#c8f36a!important}
+.hero-description{color:#b4c0bf;font-size:15px;line-height:1.9;max-width:430px}
+.tracking-form{max-width:460px;margin-top:42px}
+.tracking-form label{color:#c7d0cd}
+.tracking-input-wrap{height:64px;background:#121e23;border:1px solid #53635e;box-shadow:0 12px 40px #0003}
+.tracking-input-wrap:focus-within{border-color:#c8f36a;box-shadow:0 0 0 3px #c8f36a18}
+.tracking-input-wrap input{color:#fff;font-size:14px}
+.tracking-input-wrap input::placeholder{color:#81908e}
+.tracking-hint{color:#8e9c99}
+.hero-trust{color:#a4b0ad;margin-top:32px}
+.hero-trust svg,.hero-index span:first-child{color:#c8f36a}
+.hero-index{color:#859491}
+.hero-visual{min-height:760px;background:#101b20;border-left:1px solid rgba(200,243,106,.2)}
+.map-stage{background:#101b20}
+.live-map{background:#101b20}
+.leaflet-tile-pane{filter:grayscale(1) invert(.9) hue-rotate(180deg) brightness(.53) contrast(1.2)!important}
+.map-grid{opacity:.22;background-image:linear-gradient(rgba(200,243,106,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(200,243,106,.13) 1px,transparent 1px)}
+.map-vignette{background:linear-gradient(90deg,rgba(11,17,21,.58),transparent 35%,transparent 72%,rgba(11,17,21,.32)),linear-gradient(0deg,rgba(11,17,21,.68),transparent 30%,transparent 75%,rgba(11,17,21,.3))}
+.map-label,.map-legend,.map-route-card{background:rgba(8,15,19,.92);border-color:rgba(200,243,106,.32);backdrop-filter:blur(12px)}
+.map-label{color:#e8eee8}.map-label b,.map-route-card>strong span,.route-card-top svg,.route-live{color:#c8f36a}
+.pulse-dot,.legend-lime{background:#c8f36a;box-shadow:0 0 0 4px #c8f36a22}
+.map-coordinates{color:#d0d9d4}
+.map-legend{color:#c2ceca}
+.parcel-map-pin{border-color:#c8f36a;background:#c8f36a30;box-shadow:0 0 0 5px #c8f36a1c,0 0 22px #c8f36a99}
+.parcel-map-pin i{background:#c8f36a}
+.parcel-map-pin.orange{border-color:#ff795f;background:#ff795f30;box-shadow:0 0 0 5px #ff795f1c,0 0 22px #ff795f88}
+.parcel-map-pin.orange i{background:#ff795f}
+.ticker{background:#111b20;border-color:var(--line)}
+.ticker-label,.ticker-track{color:#b9c5c0}.ticker-track b,.ticker-status{color:#c8f36a}
+.performance-section,.shipment-section,.manifesto-section,.capability-section,.faq-section{background:#0b1115}
+.section-heading h2,.services-intro h2,.manifesto-grid h2,.expanded-heading h2,.faq-section h2{color:#f7f8f4}
+.section-heading h2 em,.services-intro h2 em,.manifesto-grid h2 em,.expanded-heading h2 em,.faq-section h2 em{color:#c8f36a}
+.metric-card,.shipment-list,.shipment-detail,.services-strip article{background:#111b20;border-color:#26363b}
+.metric-top,.list-heading,.detail-top,.progress-label{color:#aebbb6}
+.metric-card>strong,.shipment-main b,.detail-route b,.map-route-card>strong{color:#f5f7f4}
+.metric-bottom,.shipment-main small,.shipment-meta small{color:#a1afaa}
+.metric-top svg,.metric-bottom b,.text-link,.all-shipments,.detail-id,.progress-label b,.services-strip article>svg{color:#c8f36a}
+.shipment-row:hover,.shipment-row.selected{background:#1b2b30}
+.shipment-icon{background:#263b3b;color:#c8f36a}
+.progress-track span{background:#c8f36a}
+.status-out_for_delivery{color:#c8f36a;border-color:#647a42}.status-out_for_delivery i{background:#c8f36a}
+.status-in_transit{color:#ff9a83;border-color:#805347}.status-in_transit i{background:#ff795f}
+.services-strip{background:#0e171b}
+.services-intro p,.services-strip article p,.manifesto-copy p,.expanded-heading>p,.faq-section>div:first-child p{color:#aab7b2}
+.services-strip article h3{color:#f5f7f4}
+.manifesto-top{color:#91a09c}.manifesto-top span:last-child,.section-kicker{color:#c8f36a}
+.manifesto-stamp{background:linear-gradient(115deg,#18262b,#10191d);border-color:#34474a}
+.manifesto-stamp span{color:#f5f7f4}.manifesto-stamp b{color:#c8f36a}
+.capability-list,.capability-row{border-color:#34464a}.capability-row{color:#f5f7f4}.capability-row:hover{background:#152329}
+.capability-index,.capability-arrow,.capability-icon{color:#c8f36a}.capability-icon{border-color:#3a5153}
+.process-section{background:#dfe8df;color:#10191d}
+.process-section .process-heading h2{color:#10191d}
+.process-section .process-heading h2 em{color:#466b35}
+.process-section .process-heading p{color:#48564f}
+.process-track{border-color:#aab9ad}.process-step{border-color:#b9c6ba}
+.process-step>span{color:#57665e}.process-step>span i{background:#547d3b}
+.process-step>b{color:#10191d}.process-step>p{color:#56645b}
+.faq-list,.faq-item{border-color:#34464a}.faq-item{color:#f5f7f4}.faq-item>span:first-child b,.faq-item>i{color:#c8f36a}.faq-answer{color:#aab7b2}
+.closing-section{background:#152329}.closing-section h2{color:#f7f8f4}.closing-section h2 em{color:#c8f36a}.closing-section>div:nth-child(2)>p{color:#b4c0bc}
+.closing-orbit{border-color:#c8f36a66;color:#c8f36a;box-shadow:0 0 0 22px #c8f36a0b,0 0 0 44px #c8f36a06}
+.closing-side{color:#b8c5c0}.closing-side svg{color:#c8f36a}
+.footer{background:#080e12;border-color:#26363b}.footer-brand p,.footer-meta{color:#94a19d}.footer-meta a{color:#c8f36a}
+.parcel-modal{background:#e5ebe2;color:#10191d}.parcel-modal .section-kicker{color:#547d3b}.parcel-modal h2{color:#10191d}.parcel-modal>p{color:#4b5a52}.modal-foot button{background:#10191d;color:#e5ebe2}
+.dashboard-shell,.login-screen{background:#0b1115;color:#f5f7f4}
+.dash-sidebar,.login-aside{background:#111b20}
+.dash-brand-mark i,.dash-eyebrow i{background:#c8f36a}.lime,.lime-text{color:#c8f36a}
+.dash-nav-link.active{background:#24352b;color:#d9ff9d;border-color:#c8f36a44}
+.workspace-switch,.dash-panel,.dash-metric{background:#111b20;border-color:#2a3b3e}
+.login-aside{background:radial-gradient(ellipse at 30% 65%,#263d35 0%,#152329 48%,#0b1115 84%)}
+.login-aside-copy h1 em{color:#c8f36a}.login-icon{background:#23382d;border-color:#597a43;color:#c8f36a}
+.login-submit{background:#c8f36a;color:#0b1115}.login-form input:focus{border-color:#c8f36a}
+.dash-metric-head svg,.panel-heading>svg{color:#c8f36a}
+@media(max-width:1100px){.hero{grid-template-columns:minmax(380px,.92fr) minmax(0,1.08fr)}.hero-copy{padding-left:6%;padding-right:6%}}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-copy{min-height:650px;padding:58px 7% 36px;background:radial-gradient(ellipse at 12% 18%,rgba(200,243,106,.08),transparent 42%),#0b1115}.hero-visual{min-height:550px;border-left:0;border-top:1px solid rgba(200,243,106,.2)}.hero h1{font-size:clamp(56px,11vw,82px)}.process-section{background:#dfe8df}}
+@media(max-width:480px){.hero-copy{min-height:610px}.hero h1{font-size:clamp(52px,13vw,68px)}.hero-description{font-size:14px}.hero-visual{min-height:490px}}

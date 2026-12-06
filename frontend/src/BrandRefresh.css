@@ -1,0 +1,37 @@
+/* DROMIQ brand layer — shared across marketing, tracking and workspace */
+:root{--dromiq-ink:#0b1115;--dromiq-panel:#111b20;--dromiq-line:#2a3b3e;--dromiq-lime:#c8f36a;--dromiq-coral:#ff795f}
+.mp-shell{--mp-ink:#0b1115;--mp-panel:#111b20;--mp-paper:#e5ebe2;--mp-muted:#aab7b2;--mp-line:rgba(222,235,230,.14);--mp-orange:#c8f36a;--mp-blue:#83a9b5;background:#0b1115;color:#f5f7f4}
+.mp-header{background:#080e12}.mp-brand>span:last-child{color:#c8f36a}.mp-mark i{background:#c8f36a}
+.mp-nav a:hover,.mp-signin:hover,.mp-text-link:hover,.mp-inline-link:hover{color:#c8f36a}
+.mp-header-cta,.mp-button{background:#c8f36a;color:#0b1115}.mp-header-cta:hover,.mp-button:hover{background:#ddff91}
+.mp-hero{background:#0b1115;color:#f5f7f4}
+.mp-hero-copy{background:radial-gradient(ellipse at 12% 18%,rgba(200,243,106,.08),transparent 42%),#0b1115;color:#f5f7f4}
+.mp-hero h1{color:#f7f8f4}.mp-hero h1 span,.mp-kicker>span{color:#c8f36a;background:#c8f36a}
+.mp-intro{color:#b4c0bf}.mp-kicker{color:#c8d1cc}
+.mp-hero-art{background:#152329;color:#f5f7f4}.mp-art-grid{background-image:linear-gradient(#c8f36a12 1px,transparent 1px),linear-gradient(90deg,#c8f36a12 1px,transparent 1px)}
+.mp-art-ring{border-color:#c8f36a35}.mp-art-core{background:#0b1115;color:#f5f7f4;box-shadow:20px 20px 0 #c8f36a}
+.mp-art-core span,.mp-art-core b{color:#c8f36a}.mp-art-core b{color:#f5f7f4}
+.mp-art-label{background:#e5ebe2;color:#152329}.mp-art-label strong{color:#466b35}
+.mp-marquee{background:#111b20;color:#b9c5c0}.mp-marquee i{background:#c8f36a}
+.mp-intro-section{background:#0b1115}.mp-intro-section h2 em,.mp-feature-copy h2 em,.mp-process-head h2 em{color:#c8f36a}
+.mp-intro-aside p,.mp-feature-copy>p:not(.mp-kicker){color:#aab7b2}.mp-inline-link{color:#c8f36a}
+.mp-capabilities{background:#dfe8df;color:#10191d}.mp-cap-card:hover{background:#d4dfd4}.mp-cap-meta svg,.mp-cap-arrow{color:#466b35}
+.mp-feature{background:#0b1115}.mp-feature-visual{background:#152329}.mp-feature-map{background-color:#152329}
+.mp-feature-map:before,.mp-feature-map:after{border-color:#c8f36a44}.mp-map-line{background:#ff795f;box-shadow:0 0 15px #ff795f80}
+.mp-map-node{background:#c8f36a;color:#0b1115;box-shadow:0 0 0 8px #c8f36a25}
+.mp-feature-stamp{background:#080e12e8;color:#e5ebe2}.mp-feature-stamp b{color:#c8f36a}
+.mp-feature-copy{background:#0b1115}.mp-feature-copy ul{color:#d1d9d1}.mp-feature-copy li svg{color:#c8f36a}
+.mp-process{background:#111b20}.mp-process-steps{border-color:#35474b}.mp-process-steps article{border-color:#35474b}.mp-process-steps b{color:#c8f36a}.mp-process-steps p{color:#aab7b2}
+.mp-cta-band{background:#c8f36a;color:#0b1115}.mp-cta-band .mp-kicker{color:#30402a}.mp-cta-band .mp-kicker>span{background:#0b1115}.mp-button-light{background:#0b1115;color:#e5ebe2}
+.mp-footer{background:#080e12}.mp-footer-links a:hover{color:#c8f36a}
+.mp-modal{background:#e5ebe2;color:#10191d}.mp-modal .mp-kicker>span{background:#466b35}.mp-modal-icon{background:#c8f36a}
+.dashboard-shell,.login-screen{background:#0b1115;color:#f5f7f4}.dash-sidebar,.login-aside{background:#111b20}
+.dash-brand{color:#f5f7f4}.dash-brand-mark i{background:#c8f36a}.dash-nav-link.active{background:#23352b;color:#d9ff9d;border-color:#c8f36a44}
+.lime,.lime-text{color:#c8f36a}.dash-eyebrow i{background:#c8f36a}
+.dash-panel,.dash-metric,.workspace-switch{background:#111b20;border-color:#2a3b3e}
+.login-aside{background:radial-gradient(ellipse at 30% 65%,#263d35 0%,#152329 48%,#0b1115 84%)}
+.login-aside-copy h1 em{color:#c8f36a}.login-icon{background:#23382d;border-color:#597a43;color:#c8f36a}
+.login-submit{background:#c8f36a;color:#0b1115}.login-form input:focus{border-color:#c8f36a}
+.tracking-page{background:#0b1115;color:#f5f7f4}.tracking-header{border-color:#c8f36a24}.tracking-brand{color:#f5f7f4}
+.tracking-brand span:last-child{color:#c8f36a}.tracking-back{color:#c8f36a}
+@media(max-width:650px){.mp-nav{background:#111b20}}
